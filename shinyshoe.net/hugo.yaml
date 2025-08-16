@@ -1,0 +1,49 @@
+baseURL: /
+languageCode: en-us
+title: ShinyShoe
+theme: ["PaperMod"]
+menu:
+  main:
+    - name: "Home"
+      url: "/"
+      weight: 1
+    - name: "Blogs"
+      url: "/blog/"
+      weight: 2
+    - name: "About"
+      url: "/about/"
+      weight: 3
+    - name: "Search"
+      url: "/search/"
+      weight: 4
+    - name: "Contact"
+      url: "/contact/"
+      weight: 5
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+params:
+  profileMode:
+    enabled: true
+    title: "ShinyShoe"
+    subtitle: "My personal blog"
+    imageUrl: "/images/me.png"
+    imageTitle: "An ilustration of a magnetar"
+    imageWidth: 200
+    imageHeight: 200
+    buttons:
+      - name: Blogs Archive
+        url: "/blog"
+      - name: Page Source
+        url: "https://github.com/McShinyShoe/shinyshoe.net/"
+  socialIcons:
+    - name: "Bluesky"
+      url: "https://bsky.app/profile/shinyshoe.bsky.social"
+    - name: "Github"
+      url: "https://github.com/McShinyShoe/"
+    - name: "Email"
+      url: "mailto:mcshinyshoe@protonmail.com"
+    - name: "Reddit"
+      url: "https://www.reddit.com/user/Mc_ShinyShoe/"
